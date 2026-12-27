@@ -8,6 +8,8 @@
    sorted by the dependencies. Also, the first two lines of the file are required by Jekyll.
  */
 
+@import url('https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;500;600;700&display=swap');
+
 @import
     "vendor/breakpoint/breakpoint",
 
@@ -44,4 +46,17 @@
   color: #555555;
   margin-top: 2px;
   margin-bottom: 10px;
+
+/* Custom font */
+html,
+body,
+h1, h2, h3, h4, h5, h6,
+.masthead,
+.greedy-nav,
+.sidebar,
+.archive,
+.page__content,
+.page__footer {
+  font-family: "Source Sans 3", sans-serif;
+}
 }
