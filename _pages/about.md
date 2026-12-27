@@ -8,10 +8,8 @@ redirect_from:
   - /about.html
 ---
 
-Hello, everyone! 
-My name is Hyun-Bin Yoo (유현빈). I am a PhD student in the Second Language Studies program at Michigan State University.
+Welcome! 
 
-## Research Interests
+I am a doctoral student in the Second Language Studies program at Michigan State University.
 
-- Corpus Linguistics
-- Second Language Writing
+My research focuses on academic and second language writing, drawing on corpus linguistics, genre analysis, and computational methods. I am particularly interested in language use across genres, disciplines, and different groups of writers, with a focus on formulaic language and its rhetorical functions. I am also interested in exploring how computational approaches, including natural language processing (NLP) and AI-based technologies, can support analysis, assessment, and development of second language writing. 
