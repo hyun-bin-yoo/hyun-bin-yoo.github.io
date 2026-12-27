@@ -110,7 +110,7 @@ h1, h2, h3, h4, h5, h6,
 }
 
 /* Mobile author profile layout */
-@media (max-width: 1023px) {
+@media (max-width: 57.8124em) {
   .sidebar :has(> .author__avatar):has(> .author__content) {
     display: grid;
     grid-template-columns: 160px minmax(0, 1fr);
