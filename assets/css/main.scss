@@ -61,17 +61,13 @@ h1, h2, h3, h4, h5, h6,
   font-family: "Source Sans 3", sans-serif;
 }
 
-/* Author profile image */
+/* Fixed author profile image */
 .author__avatar img {
+  width: 160px;
+  min-width: 160px;
+  max-width: 160px;
+  height: auto;
   border-radius: 0;
   padding: 0;
   border: none;
-}
-
-@media (min-width: 1024px) {
-  .author__avatar img {
-    width: 160px;
-    max-width: 160px;
-    height: auto;
-  }
 }
