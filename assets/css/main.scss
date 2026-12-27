@@ -60,3 +60,18 @@ h1, h2, h3, h4, h5, h6,
 .page__footer {
   font-family: "Source Sans 3", sans-serif;
 }
+
+/* Author profile image */
+.author__avatar img {
+  border-radius: 0;
+  padding: 0;
+  border: none;
+}
+
+@media (min-width: 1024px) {
+  .author__avatar img {
+    width: 160px;
+    max-width: 160px;
+    height: auto;
+  }
+}
